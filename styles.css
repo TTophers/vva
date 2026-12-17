@@ -602,3 +602,37 @@ footer a:hover { text-decoration: underline; }
     display: flex !important;
   }
 }
+
+/* =========================
+   Newsletter Gallery Container
+========================= */
+.newsletter-gallery {
+  max-width: 920px;
+  margin: 2.5rem auto 0;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+}
+
+.newsletter-gallery .slideshow {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 860px;
+  height: 480px; /* holds space for the absolutely positioned slides */
+}
+
+.newsletter-gallery .slide,
+.newsletter-gallery .slide img {
+  height: 480px;
+}
+
+@media (max-width: 700px) {
+  .newsletter-gallery .slideshow,
+  .newsletter-gallery .slide,
+  .newsletter-gallery .slide img {
+    height: 300px;
+  }
+}
